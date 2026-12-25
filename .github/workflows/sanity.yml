@@ -35,7 +35,6 @@ concurrency:
 jobs:
   aplogno:
     runs-on: ubuntu-slim
-    continue-on-error: true
     timeout-minutes: 5
     steps:
     - uses: actions/checkout@v6
@@ -46,7 +45,6 @@ jobs:
 
   buildconf:
     runs-on: ubuntu-slim
-    continue-on-error: true
     timeout-minutes: 5
     steps:
     - uses: actions/checkout@v6
@@ -58,7 +56,6 @@ jobs:
 
   docs:
     runs-on: ubuntu-slim
-    continue-on-error: true
     timeout-minutes: 5
     steps:
     - uses: actions/checkout@v6
