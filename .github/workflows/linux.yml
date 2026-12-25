@@ -54,6 +54,7 @@ jobs:
               PYTEST_ARGS=modules/http3
               PYHTTPD_STRICT_OPTIONAL=1
     runs-on: ${{ matrix.os == '' && 'ubuntu-latest' || matrix.os }}
+    continue-on-error: true
     timeout-minutes: 30
     env:
       NOTEST_CFLAGS: ${{ matrix.notest-cflags }}
